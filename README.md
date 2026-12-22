@@ -1,11 +1,12 @@
-## 陈源浚 · Robotics Software Engineer
+## 技术栈 · Tech Stack
 
-专注于四足机器人自主导航，关注动态环境下的定位稳定性与实时避障。
-
-### 技术方向
-
-| 方向 | 关注的问题 | 常用工具 |
-| --- | --- | --- |
-| 定位与建图 | 激光雷达与惯性数据融合、点云地图 | ROS、FAST-LIO2 |
-| 导航与感知 | 路径规划、目标检测、动态避障 | C++、Python、YOLO |
-| 系统集成 | 传感器接入、边缘部署、实机调试 | Linux、NVIDIA Jetson、STM32 |
+| 方向 | 技术栈 |
+| :--- | :--- |
+| 编程语言 | C++ · Python · C · TypeScript |
+| 机器人系统 | ROS 1 · ROS 2 · TF · pluginlib · Linux |
+| SLAM 与点云 | FAST-LIO2 · PCL · KISSMatcher · small_gicp |
+| 导航与控制 | Nav2 · move_base · A* · MPPI · NMPC（CasADi） |
+| 视觉与语义感知 | YOLOv8 · OpenCLIP |
+| 仿真与调试 | Gazebo · RViz · rosbag |
+| 嵌入式与边缘计算 | STM32 · LVGL · NVIDIA Jetson |
+| Web 开发 | React · Vite · Cloudflare Workers · D1 |

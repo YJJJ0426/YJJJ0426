@@ -1,16 +1,21 @@
-## 技术栈 · Tech Stack
+## 🤖 开发方向 · Development Areas
 
-| 技术方向 | 框架、算法与工具 |
+| 开发方向 | 主要内容 |
 | :--- | :--- |
-| 编程语言 | C++ · Python · C · TypeScript |
-| ROS 开发 | ROS 1 · ROS 2 · TF · pluginlib |
-| 定位与建图 | FAST-LIO · FAST-LIO2 · hdl_localization |
-| 点云处理与配准 | PCL · KISS-Matcher · small_gicp |
-| 视觉分割与图文检索 | YOLOv8 分割 · OpenCLIP |
-| 导航框架 | ROS 1 Navigation（move_base）· ROS 2 Navigation（Nav2） |
-| 全局路径规划 | PRM · A* |
-| 模型预测控制 | MPPI · NMPC（基于 CasADi 实现） |
-| 仿真与调试 | Gazebo · RViz · rosbag |
-| 系统与边缘部署 | Linux · NVIDIA Jetson |
-| 嵌入式开发 | STM32 · LVGL |
-| Web 开发 | React · Vite · Cloudflare Workers · D1 |
+| 定位与建图 | 激光 SLAM、多传感器融合、全局重定位 |
+| 自主导航 | 路径规划、轨迹跟踪、动态避障 |
+| 环境感知 | 三维点云处理、视觉感知、语义建图 |
+| 机器人系统集成 | 传感器接入、多平台适配、实机部署与调试 |
+| 四足机器人 | 运动控制、强化学习策略部署 |
+| 嵌入式开发 | 信号采集、波形生成、人机交互 |
+
+### 🛠️ 核心技术 · Tech Stack
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/c/c-original.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;C &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/cplusplus/cplusplus-original.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;C++ &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Python &nbsp;
+  <img src="https://api.iconify.design/simple-icons/ros.svg?color=%234A87BE" width="22" height="22" align="absmiddle" alt="">&nbsp;ROS&nbsp;1&nbsp;/&nbsp;ROS&nbsp;2 &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/linux/linux-original.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Linux &nbsp;
+  <img src="https://api.iconify.design/simple-icons/nvidia.svg?color=%2376B900" width="22" height="22" align="absmiddle" alt="">&nbsp;NVIDIA&nbsp;Jetson
+</p>
